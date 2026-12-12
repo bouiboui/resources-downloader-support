@@ -1,12 +1,11 @@
 # Resources Downloader terms of use
 
-Last updated: August 30, 2026
+Last updated December 11, 2026
 
 Resources Downloader helps you review and download files that your browser is
 already permitted to access. By using it, you agree to these terms.
 
-Resources Downloader is published by cod3.net. Lemon Squeezy acts as merchant
-of record for Pro purchases. Written support is available at
+Resources Downloader is published by cod3.net. Stripe Managed Payments handles new Pro purchases as merchant of record. Lemon Squeezy handles previous orders. Written support is available at
 [dev@cod3.net](mailto:dev@cod3.net).
 
 ## Acceptable use
@@ -35,7 +34,7 @@ reliable queued downloads, and Clean ZIP. A license is for the purchaser and is
 subject to the activation limit shown at checkout, currently three active
 installations.
 
-The extension validates Pro with Lemon Squeezy when online. A successful
+The extension validates Pro with the Resources Downloader license service for all keys when online. A successful
 validation permits up to 30 days of cached offline access. Deactivation releases
 one installation. A disabled or refunded license loses access at the next
 online validation, or when the offline grace period expires.

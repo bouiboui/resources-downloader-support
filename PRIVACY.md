@@ -1,6 +1,6 @@
 # Resources Downloader privacy policy
 
-Last updated: October 8, 2026
+Last updated December 12, 2026
 
 Resources Downloader is designed to process page resources locally in your
 browser. It does not collect product analytics and does not sell personal data.
@@ -27,7 +27,7 @@ The extension can store the following in `chrome.storage.local`:
 - filter, naming, and saved site-setup preferences, including the site hostname
   and any search term you explicitly save;
 - a one-time free-trial state;
-- an encrypted Lemon Squeezy license key, activation instance ID, product
+- an encrypted Pro license key, activation instance ID, product
   variant ID, and last validation date when you activate Pro. The encryption
   key is non-extractable and kept separately by the browser in the extension's
   private IndexedDB storage.
@@ -42,13 +42,10 @@ product measurement.
 Resources Downloader connects to:
 
 - the pages and resource URLs you choose to scan or download;
-- Lemon Squeezy when you open checkout or activate, validate, or deactivate a
-  Pro license. Lemon Squeezy receives the checkout and license information
-  needed to provide that service and applies its own privacy policy. Its
-  License API can return purchase metadata such as the purchaser's name and
-  email address in the response. The extension does not use or store those
-  identity fields; they exist only transiently in the response held in memory;
-- GitHub only when you choose a policy or support link.
+- Stripe Managed Payments when you buy Pro. Stripe processes payment and sends a signed confirmation to the publisher. The license service on Cloudflare keeps the payment reference, hashes of the checkout session and license key, browser activation identifiers and timestamps for fulfillment, refunds and support. Your key and instance identifier are transmitted over HTTPS for license operations. No page or file data is needed.
+- The same license service when you use a previously issued key. Existing activation IDs and hashed license keys were imported to preserve your access. Version 0.1.2 and later do not send keys to Lemon Squeezy.
+- Older versions (0.1.0 and 0.1.1) can still contact Lemon Squeezy for legacy license operations. Its API can return purchaser details in memory. Those versions do not store the purchaser's name or email. Update in place to use the current service.
+- The publisher’s site when you read these policies and GitHub if you open a public support issue.
 
 The extension does not upload browsing history, scanned page contents, or
 downloaded files to the publisher.
@@ -103,7 +100,7 @@ Use the [support page](https://github.com/bouiboui/resources-downloader-support/
 for product issues or email [dev@cod3.net](mailto:dev@cod3.net), but never post
 license keys, private page URLs, order details, or downloaded content in a
 public issue. For order or refund matters, use email or reply to the private
-contact information in your Lemon Squeezy receipt.
+contact information in your payment receipt.
 
 Material changes to this policy will be dated here and reflected in the Chrome
 Web Store disclosure.
