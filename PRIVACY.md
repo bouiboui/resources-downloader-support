@@ -42,7 +42,7 @@ product measurement.
 Resources Downloader connects to:
 
 - the pages and resource URLs you choose to scan or download;
-- Stripe Managed Payments when you buy Pro. Stripe processes payment and sends a signed confirmation to the publisher. The license service on Cloudflare keeps the payment reference, hashes of the checkout session and license key, browser activation identifiers and timestamps for fulfillment, refunds and support. Your key and instance identifier are transmitted over HTTPS for license operations. No page or file data is needed.
+- Stripe Managed Payments when you buy Pro. Stripe processes payment and sends a signed confirmation to the publisher. The license service on Cloudflare keeps the payment reference, hashes of the checkout session and license key, browser activation identifiers and timestamps for fulfillment, refunds and support. Your key and instance identifier are transmitted over HTTPS for license operations. When license email delivery is enabled, the license service sends your checkout email address and license key to Cloudflare Email Sending to deliver your purchase. The license database does not store your email address or plaintext key. No page or file data is needed.
 - The same license service when you use a previously issued key. Existing activation IDs and hashed license keys were imported to preserve your access. Version 0.1.2 and later do not send keys to Lemon Squeezy.
 - Older versions (0.1.0 and 0.1.1) can still contact Lemon Squeezy for legacy license operations. Its API can return purchaser details in memory. Those versions do not store the purchaser's name or email. Update in place to use the current service.
 - The publisher’s site when you read these policies and GitHub if you open a public support issue.
@@ -97,7 +97,7 @@ that grace period expires.
 ## Support
 
 Use the [support page](https://github.com/bouiboui/resources-downloader-support/issues/new)
-for product issues or email [dev@cod3.net](mailto:dev@cod3.net), but never post
+for product issues or email [resources-downloader@cod3.net](mailto:resources-downloader@cod3.net), but never post
 license keys, private page URLs, order details, or downloaded content in a
 public issue. For order or refund matters, use email or reply to the private
 contact information in your payment receipt.
